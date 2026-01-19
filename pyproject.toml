@@ -3,12 +3,12 @@ requires = ["pdm-backend>=2.4.0"]
 build-backend = "pdm.backend"
 
 [project]
-name = "seo-mcp"
+name = "iflow-mcp_egebese_seo-mcp"
 version = "0.2.4"
 description = "A free SEO tool MCP (Model Control Protocol) service based on Ahrefs data. Includes features such as backlinks, keyword ideas, and more."
 readme = "README.md"
 authors = [
-    {name = "cnych", email = "ych_1024@163.com"}
+    {name = "egebese", email = "egebese@example.com"}
 ]
 license = {text = "MIT"}
 classifiers = [
@@ -25,11 +25,11 @@ dependencies = [
 ]
 
 [project.scripts]
-seo-mcp = "seo_mcp.server:main"
+iflow-mcp-egebese-seo-mcp = "seo_mcp.server:main"
 
 [project.urls]
-"Homepage" = "https://github.com/cnych/seo-mcp"
-"Bug Tracker" = "https://github.com/cnych/seo-mcp/issues"
+"Homepage" = "https://github.com/iflow-mcp/egebese-seo-research-mcp"
+"Bug Tracker" = "https://github.com/iflow-mcp/egebese-seo-research-mcp/issues"
 
 [tool.setuptools]
 packages = ["seo_mcp"]
